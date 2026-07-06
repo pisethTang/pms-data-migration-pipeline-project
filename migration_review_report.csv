@@ -1,0 +1,78 @@
+PatientID,Name,Issues Found,Issue Count
+(missing),Jesus Gonzalez,Missing PatientID | Phone: unrecognised (raw='(6) 1659 3870') | Possible duplicate of PT-1039 (HIGH),3
+PT-1171,Laura Yates,DOB: ambiguous (raw='09-01-1996') | Phone: unrecognised (raw='(4) 2097 2425'),2
+(missing),Tina Woodard,Missing PatientID | DOB: ambiguous (raw='08-11-1939'),2
+PT-1179,Donna Pierce,"Phone: unrecognised (raw='(4) 7857 7628') | Email: multiple_resolved (raw='donna.pierce@example.com, donna@workmail.com')",2
+PT-1037,Anne Gonzalez,"Email: multiple_resolved (raw='anne.gonzalez@example.com, anne@workmail.com') | Possible duplicate of PT-1185 (HIGH)",2
+PT-1138,Katherine Gonzalez,"Phone: unrecognised (raw='(5) 8996 6362') | Email: multiple_resolved (raw='katherine.gonzalez@example.com, katherine@workmail.com')",2
+PT-1016,Miguel Carroll,DOB: ambiguous (raw='11-07-2004') | Phone: unrecognised (raw='(6) 3426 8041'),2
+PT-1184,Christopher Mendoza,"DOB: ambiguous (raw='05-03-1998') | Email: multiple_resolved (raw='christopher.mendoza@example.com, christopher@workmail.com')",2
+PT-1021,Erin Stevenson,Phone: unrecognised (raw='06 8752 3780') | Possible duplicate of PT-1183 (HIGH),2
+PT-1039,Jesus Gonzalez,Phone: unrecognised (raw='(6) 1659 3870') | Possible duplicate of (missing) (HIGH),2
+PT-1060,David Banks,DOB: ambiguous (raw='11-07-1939') | Phone: unrecognised (raw='05 6553 8430'),2
+PT-1007,Christopher Mendoza,"DOB: ambiguous (raw='05-03-1998') | Email: multiple_resolved (raw='christopher.mendoza@example.com, christopher@workmail.com')",2
+(missing),Judith Morris,Missing PatientID | Possible duplicate of PT-1030 (HIGH),2
+PT-1173,Susan Hampton,"Phone: unrecognised (raw='(4) 1331 6535') | Email: multiple_resolved (raw='susan.hampton@example.com, susan@workmail.com')",2
+PT-1115,Roger Morrison,"Medicare: checksum_failed (raw='5028-72806-8') | Email: multiple_resolved (raw='roger.morrison@example.com, roger@workmail.com')",2
+PT-1097,Thomas Quinn,"Medicare: checksum_failed (raw='8962-37910-3') | Email: multiple_resolved (raw='thomas.quinn@example.com, thomas@workmail.com')",2
+PT-1020,Debra Stewart,"Phone: unrecognised (raw='(6) 6067 7691') | Email: multiple_resolved (raw='debra.stewart@example.com, debra@workmail.com')",2
+PT-1185,Anne Gonzalez,"Email: multiple_resolved (raw='anne.gonzalez@example.com, anne@workmail.com') | Possible duplicate of PT-1037 (HIGH)",2
+(missing),Andrea Orr,Missing PatientID | Possible duplicate of PT-1012 (HIGH),2
+PT-1183,Erin Stevenson,Phone: unrecognised (raw='(4) 5817 8598') | Possible duplicate of PT-1021 (HIGH),2
+PT-1181,Elizabeth Ward,"Email: multiple_resolved (raw='elizabeth.ward@example.com, elizabeth@workmail.com') | Possible duplicate of PT-1048 (HIGH)",2
+PT-1082,Cory Aguilar,"Phone: unrecognised (raw='(5) 7981 3730') | Email: multiple_resolved (raw='cory.aguilar@example.com, cory@workmail.com')",2
+PT-1048,Elizabeth Ward,"Email: multiple_resolved (raw='elizabeth.ward@example.com, elizabeth@workmail.com') | Possible duplicate of PT-1181 (HIGH)",2
+PT-1110,Donald Nunez,Medicare: checksum_failed (raw='5372836454'),1
+PT-1118,David Marsh,"Email: multiple_resolved (raw='david.marsh@example.com, david@workmail.com')",1
+PT-1134,Bethany Reed,"Email: multiple_resolved (raw='bethany.reed@example.com, bethany@workmail.com')",1
+PT-1084,Christopher James,"Email: multiple_resolved (raw='christopher.james@example.com, christopher@workmail.com')",1
+PT-1074,Olivia Jacobson,Phone: unrecognised (raw='05 5668 8355'),1
+PT-1101,Brandon Ramirez,"Email: multiple_resolved (raw='brandon.ramirez@example.com, brandon@workmail.com')",1
+PT-1047,Robert Davis,DOB: ambiguous (raw='03-07-1945'),1
+PT-1000,Megan Molina,"Email: multiple_resolved (raw='megan.molina@example.com, megan@workmail.com')",1
+PT-1100,Julie Miller,"Email: multiple_resolved (raw='julie.miller@example.com, julie@workmail.com')",1
+PT-1092,Kathy Larson,Phone: unrecognised (raw='06 6781 1797'),1
+PT-1127,Brian Vasquez,Medicare: checksum_failed (raw='5290365601'),1
+PT-1166,Jacob Sweeney,Phone: unrecognised (raw='06 8113 3573'),1
+PT-1019,Misty Thompson,Medicare: checksum_failed (raw='5698160374'),1
+PT-1094,Heather Hodge,"Email: multiple_resolved (raw='heather.hodge@example.com, heather@workmail.com')",1
+PT-1143,Faith Olson,"Email: multiple_resolved (raw='faith.olson@example.com, faith@workmail.com')",1
+PT-1116,Patty Rodriguez,Medicare: checksum_failed (raw='9770 98863 0'),1
+PT-1012,Andrea Orr,Possible duplicate of (missing) (HIGH),1
+PT-1077,Dominique Myers,"Email: multiple_resolved (raw='dominique.myers@example.com, dominique@workmail.com')",1
+PT-1150,Chad Fritz,Phone: unrecognised (raw='(4) 2415 8483'),1
+PT-1140,Julie Pierce,DOB: ambiguous (raw='12-11-1995'),1
+PT-1129,Jeffrey Anderson,Phone: unrecognised (raw='06 8912 6706'),1
+PT-1180,Miguel Carroll,DOB: ambiguous (raw='11-07-2004'),1
+PT-1066,Joseph Horne,Phone: unrecognised (raw='(6) 8033 7626'),1
+PT-1165,Samantha Harris,Medicare: checksum_failed (raw='2770-40545-1'),1
+PT-1167,Joel Foster,Phone: unrecognised (raw='(4) 4891 2571'),1
+PT-1062,Carla Gonzalez,"Email: multiple_resolved (raw='carla.gonzalez@example.com, carla@workmail.com')",1
+PT-1028,Jodi Horton,"Email: multiple_resolved (raw='jodi.horton@example.com, jodi@workmail.com')",1
+PT-1172,Hailey Hall,"Email: multiple_resolved (raw='hailey.hall@example.com, hailey@workmail.com')",1
+PT-1015,John Parks,Medicare: checksum_failed (raw='4844-01644-0'),1
+PT-1119,Marcus Meyers,Medicare: checksum_failed (raw='9685-62489-5'),1
+PT-1182,Leon Williams,DOB: ambiguous (raw='10-03-1955'),1
+PT-1133,Christopher Colon,DOB: ambiguous (raw='09-03-1943'),1
+PT-1081,Keith Shaffer,Phone: unrecognised (raw='(5) 7553 8204'),1
+PT-1136,Sarah Sullivan,DOB: ambiguous (raw='04-01-1991'),1
+PT-1154,Rose Ramsey,DOB: ambiguous (raw='07-04-1954'),1
+PT-1004,Tina Woodard,DOB: ambiguous (raw='08-11-1939'),1
+PT-1003,Ryan Collins,Phone: unrecognised (raw='06 5010 3677'),1
+PT-1026,Nicholas Smith,Phone: unrecognised (raw='(4) 7389 7865'),1
+PT-1103,Nancy White,DOB: ambiguous (raw='11-12-2014'),1
+PT-1122,Jacob Solomon,DOB: ambiguous (raw='11-01-1989'),1
+PT-1098,Stacey Lee,"Email: multiple_resolved (raw='stacey.lee@example.com, stacey@workmail.com')",1
+PT-1009,Roger Schwartz,DOB: ambiguous (raw='05-09-1991'),1
+PT-1043,Jennifer Pham,"Email: multiple_resolved (raw='jennifer.pham@example.com, jennifer@workmail.com')",1
+PT-1147,Jacob Thompson,DOB: ambiguous (raw='04-01-1965'),1
+PT-1111,Linda Nelson,"Email: multiple_resolved (raw='linda.nelson@example.com, linda@workmail.com')",1
+PT-1125,Ann Duncan,Medicare: checksum_failed (raw='6519 39843 8'),1
+PT-1014,Leon Williams,DOB: ambiguous (raw='10-03-1955'),1
+PT-1001,Kelsey Mahoney,"Email: multiple_resolved (raw='kelsey.mahoney@example.com, kelsey@workmail.com')",1
+PT-1124,David Cortez,DOB: ambiguous (raw='05-12-2000'),1
+PT-1085,Tony Mckee,DOB: ambiguous (raw='07-10-1953'),1
+PT-1036,Ryan Owens,"Email: multiple_resolved (raw='ryan.owens@example.com, ryan@workmail.com')",1
+PT-1117,Holly Russell,DOB: ambiguous (raw='05-12-1935'),1
+PT-1030,Judith Morris,Possible duplicate of (missing) (HIGH),1
+PT-1128,Nicole Maddox,DOB: ambiguous (raw='03-02-1945'),1
