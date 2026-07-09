@@ -19,7 +19,7 @@ rather than just saying "the data's messy."
 import re
 import pandas as pd
 
-df = pd.read_csv("mock_legacy_export.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/mock_legacy_export.csv", dtype=str, keep_default_na=False)
 
 print(f"df = {df}")
 print(f"Total rows: {len(df)}\n")

@@ -25,7 +25,7 @@ repeat a claim you haven't personally verified.
 import re
 import pandas as pd
 
-df = pd.read_csv("step4_partial_clean.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/step4_partial_clean.csv", dtype=str, keep_default_na=False)
 
 CHECKSUM_WEIGHTS = [1, 3, 7, 9, 1, 3, 7, 9]
 
@@ -88,5 +88,5 @@ for _, row in checksum_failed.head(8).iterrows():
 wrong_length = df[df["Medicare_status"] == "wrong_length"]
 print(f"\nFlagged: wrong digit count ({len(wrong_length)} rows)")
 
-df.to_csv("step5_partial_clean.csv", index=False)
-print("\nSaved progress -> step5_partial_clean.csv")
+df.to_csv("output/step5_partial_clean.csv", index=False)
+print("\nSaved progress -> output/step5_partial_clean.csv")

@@ -30,7 +30,7 @@ The default chosen here (documented, not hidden):
 
 import pandas as pd
 
-df = pd.read_csv("step6_partial_clean.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/step6_partial_clean.csv", dtype=str, keep_default_na=False)
 
 
 def split_emails(raw):
@@ -92,5 +92,5 @@ print(f"\nFrequency: {len(multi_email_report)}/{len(df)} rows ({pct:.1f}%) had m
 print("At this frequency, this is worth flagging to Product as a recurring")
 print("pattern across customer migrations, not just handling case-by-case.")
 
-df.to_csv("step7_partial_clean.csv", index=False)
-print("\nSaved progress -> step7_partial_clean.csv")
+df.to_csv("output/step7_partial_clean.csv", index=False)
+print("\nSaved progress -> output/step7_partial_clean.csv")

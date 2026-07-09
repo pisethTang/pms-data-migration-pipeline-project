@@ -15,7 +15,7 @@ if we don't have a confident answer, we say so instead of picking one.
 
 import pandas as pd
 
-df = pd.read_csv("step5_partial_clean.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/step5_partial_clean.csv", dtype=str, keep_default_na=False)
 
 
 def build_lookup(*groups):
@@ -101,5 +101,5 @@ for col, fn in [
         print(unrecognised[col].value_counts().to_string())
     print()
 
-df.to_csv("step6_partial_clean.csv", index=False)
-print("Saved progress -> step6_partial_clean.csv")
+df.to_csv("output/step6_partial_clean.csv", index=False)
+print("Saved progress -> output/step6_partial_clean.csv")

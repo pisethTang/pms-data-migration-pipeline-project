@@ -197,10 +197,10 @@ random.shuffle(rows)
 # --- Write it out -----------------------------------------------------------
 
 fieldnames = list(rows[0].keys())
-with open("mock_legacy_export.csv", "w", newline="") as f:
+with open("output/mock_legacy_export.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=fieldnames)
     writer.writeheader()
     writer.writerows(rows)
 
-print(f"Generated {len(rows)} rows -> mock_legacy_export.csv")
+print(f"Generated {len(rows)} rows -> output/mock_legacy_export.csv")
 print("Now actually open this file and look at it before writing any cleaning code.")

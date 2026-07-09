@@ -25,9 +25,9 @@ Three things happen here:
    nothing about either row looks broken on its own.
 
 3. Everything gets split into two real deliverables:
-     - clean_import_ready.csv  -> rows with zero flags, mapped into
+     - output/clean_import_ready.csv  -> rows with zero flags, mapped into
        splose's actual Client import schema, ready to hand off
-     - migration_review_report.csv -> every flagged row, with the
+     - output/migration_review_report.csv -> every flagged row, with the
        specific evidence for why it was flagged, for the Customer team
        to action without needing to re-investigate from scratch
 
@@ -42,7 +42,7 @@ import re
 import pandas as pd
 from itertools import combinations
 
-df = pd.read_csv("step7_partial_clean.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/step7_partial_clean.csv", dtype=str, keep_default_na=False)
 
 # =============================================================================
 # PART A: trivial leftover fields
@@ -206,8 +206,8 @@ def map_to_splose_schema(row):
     return out
 
 clean_export = pd.DataFrame([map_to_splose_schema(row) for _, row in clean_rows.iterrows()])
-clean_export.to_csv("clean_import_ready.csv", index=False)
-print(f"\nWrote clean_import_ready.csv  ({len(clean_export)} rows, splose Client schema)")
+clean_export.to_csv("output/clean_import_ready.csv", index=False)
+print(f"\nWrote output/clean_import_ready.csv  ({len(clean_export)} rows, splose Client schema)")
 
 review_rows = []
 for _, row in flagged_rows.iterrows():
@@ -222,8 +222,8 @@ for _, row in flagged_rows.iterrows():
     })
 
 review_export = pd.DataFrame(review_rows).sort_values("Issue Count", ascending=False)
-review_export.to_csv("migration_review_report.csv", index=False)
-print(f"Wrote migration_review_report.csv  ({len(review_export)} rows, full evidence per row)")
+review_export.to_csv("output/migration_review_report.csv", index=False)
+print(f"Wrote output/migration_review_report.csv  ({len(review_export)} rows, full evidence per row)")
 
 print("\nSample of the review report (highest-issue rows first):")
 print(review_export.head(5).to_string(index=False))

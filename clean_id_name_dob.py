@@ -21,7 +21,7 @@ import re
 import pandas as pd
 from datetime import datetime
 
-df = pd.read_csv("mock_legacy_export.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/mock_legacy_export.csv", dtype=str, keep_default_na=False)
 df["_original_row"] = df.index  # internal-only reference, never shown to a human as "the" ID
 
 # =============================================================================
@@ -205,5 +205,5 @@ print(f"\nAmbiguous dates that need a human to resolve ({len(ambiguous)} rows):"
 for _, row in ambiguous.head(6).iterrows():
     print(f"  PatientID {row['PatientID'] or '(missing)'}: raw='{row['DOB']}' -> {row['DOB_note']}")
 
-df.to_csv("step3_partial_clean.csv", index=False)
-print("\nSaved progress -> step3_partial_clean.csv")
+df.to_csv("output/step3_partial_clean.csv", index=False)
+print("\nSaved progress -> output/step3_partial_clean.csv")

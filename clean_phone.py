@@ -23,7 +23,7 @@ goes nowhere.
 import re
 import pandas as pd
 
-df = pd.read_csv("step3_partial_clean.csv", dtype=str, keep_default_na=False)
+df = pd.read_csv("output/step3_partial_clean.csv", dtype=str, keep_default_na=False)
 
 AU_MOBILE_PREFIX = "4"
 AU_LANDLINE_AREA_CODES = {"2", "3", "7", "8"}
@@ -106,5 +106,5 @@ for _, row in unrecognised.head(8).iterrows():
     pid = row["PatientID"] or "(missing)"
     print(f"  PatientID {pid}: raw='{row['Phone']}' -> {row['Phone_note']}")
 
-df.to_csv("step4_partial_clean.csv", index=False)
-print("\nSaved progress -> step4_partial_clean.csv")
+df.to_csv("output/step4_partial_clean.csv", index=False)
+print("\nSaved progress -> output/step4_partial_clean.csv")
